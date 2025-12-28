@@ -1,0 +1,14 @@
+name: flutter_feature_generator
+description: A powerful CLI tool to generate Flutter features following Clean Architecture.
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  args: ^2.4.2
+  path: ^1.8.3
+  yaml: ^3.1.2
+
+executables:
+  fgen: fgen

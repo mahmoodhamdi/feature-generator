@@ -1,0 +1,24 @@
+# Flutter Feature Generator Configuration
+# ========================================
+# Copy this file to your project root as `.fgenrc`
+# These settings will be used as defaults when running fgen
+
+# Use Freezed for immutability
+# Generates @freezed classes instead of Equatable
+freezed: false
+
+# Add pagination support
+# Generates pagination params, meta, and infinite scroll handling
+pagination: false
+
+# Use Hive for local caching
+# Generates local data source with Hive storage
+hive: false
+
+# Generate test files
+# Creates test directory structure with basic test file
+tests: true
+
+# Generate CRUD use cases
+# Creates GetAll, GetById, Create, Update, Delete use cases
+crud: true
